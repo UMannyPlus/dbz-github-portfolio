@@ -149,7 +149,7 @@ const App = () => {
                         <GitCommit size={16} className="text-emerald-500" />
                     </div>
                     <GitHubCalendar 
-                        username="dbenzaken98" 
+                        username="UMannyPlus" 
                         blockSize={12}
                         blockMargin={4}
                         blockRadius={2}
